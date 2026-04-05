@@ -1,0 +1,10 @@
+
+User-agent: *
+Disallow: /checkout
+Allow: /catalogo
+Allow: /produto
+Allow: /quiz
+Allow: /resultado
+Allow: /parabens
+Allow: /
+Sitemap: https://example.com/sitemap.xml
